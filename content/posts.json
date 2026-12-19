@@ -1,5 +1,16 @@
 [
   {
+    "slug": "context-quality",
+    "title": "입력 토큰을 43% 줄였더니, AI가 통과한 테스트 한 건을 놓쳤다",
+    "summary": "중복 로그를 덜어 낸 뒤 90개 작업을 두 번 채점했다. 정답은 다섯 건 늘었지만, 원래 맞혔던 테스트 집계가 틀렸다. 전체 점수에 가려진 한 건을 추적했다.",
+    "category": "AI 개발",
+    "date": "2026-12-19",
+    "updated": "2026-12-19",
+    "draft": true,
+    "source": "posts/context-quality.md",
+    "sourceBaseUrl": "https://github.com/owencity/owencity.github.io/blob/main/content/posts/"
+  },
+  {
     "slug": "last-stock-ordering",
     "title": "마지막 재고 한 개에서 CPU의 처리 순서까지",
     "summary": "마지막 재고 한 개에 두 구매 요청이 겹치면 누가 먼저 처리될까? DB 잠금에서 시작해 여러 CPU 코어가 같은 자원에 접근할 때의 처리 순서를 살펴봤습니다.",
